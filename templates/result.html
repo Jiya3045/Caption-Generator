@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h2>🎉 Caption Generated</h2>
+
+    <img src="{{ url_for('static', filename='uploads/' + image) }}"
+         width="400">
+
+    <br><br>
+
+    <h3>{{ caption }}</h3>
+
+    <br>
+
+    <a href="/upload">
+        <button class="btn">Upload Another Image</button>
+    </a>
+
+</div>
+
+{% endblock %}
